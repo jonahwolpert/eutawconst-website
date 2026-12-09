@@ -1471,7 +1471,9 @@ main:focus {
   .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
   .blog-list { grid-template-columns: 1fr; }
   .gallery-grid { grid-template-columns: 1fr 1fr; }
-  .stats { grid-template-columns: 1fr 1fr; }
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3); }
+  .stat { padding: var(--space-3); }
+  .stat-number { font-size: 2.25rem; }
   .footer-grid { grid-template-columns: 1fr; }
   .form-row { grid-template-columns: 1fr; }
   .btn-group { flex-direction: column; width: 100%; }
