@@ -744,6 +744,19 @@ main:focus {
   margin-bottom: var(--space-3);
 }
 
+/* Card heading that is not an h3 in the outline (services jump links,
+   blog cards as h2). Same look as .card h3. */
+.card-title {
+  display: block;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: clamp(1.25rem, 2.2vw, 1.5rem);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--color-navy);
+  margin-bottom: var(--space-3);
+}
+
 .card p {
   color: var(--color-gray-700);
   font-size: 0.95rem;
