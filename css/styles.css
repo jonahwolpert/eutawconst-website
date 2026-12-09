@@ -655,6 +655,10 @@ main:focus {
   max-width: 640px;
 }
 
+.page-header-actions {
+  margin-top: var(--space-6);
+}
+
 .breadcrumbs {
   display: flex;
   gap: var(--space-2);
