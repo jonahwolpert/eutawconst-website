@@ -152,14 +152,14 @@ Google will show you several verification methods. Pick **HTML tag**. It gives y
 1. **Sitemaps → Add a new sitemap** → enter `sitemap.xml` → Submit
 2. **URL Inspection** → paste these URLs one at a time and click "Request Indexing":
    - `https://www.eutawconst.com/`
-   - `https://www.eutawconst.com/services.html`
-   - `https://www.eutawconst.com/lake-marion.html`
-   - `https://www.eutawconst.com/commercial.html`
-   - `https://www.eutawconst.com/faq.html`
-   - `https://www.eutawconst.com/about.html`
-   - `https://www.eutawconst.com/gallery.html`
+   - `https://www.eutawconst.com/services`
+   - `https://www.eutawconst.com/lake-marion`
+   - `https://www.eutawconst.com/commercial`
+   - `https://www.eutawconst.com/faq`
+   - `https://www.eutawconst.com/about`
+   - `https://www.eutawconst.com/gallery`
    - `https://www.eutawconst.com/blog/`
-   - `https://www.eutawconst.com/blog/how-to-build-a-dock-on-lake-marion.html`
+   - `https://www.eutawconst.com/blog/how-to-build-a-dock-on-lake-marion`
 
 This tells Google "please crawl these now" instead of waiting weeks.
 
