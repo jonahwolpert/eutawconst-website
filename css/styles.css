@@ -659,6 +659,24 @@ main:focus {
   margin-top: var(--space-6);
 }
 
+.form-hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.form-status:empty {
+  display: none;
+}
+
+.form-status {
+  margin-top: var(--space-4);
+  font-weight: 600;
+  color: var(--color-navy);
+}
+
 .breadcrumbs {
   display: flex;
   gap: var(--space-2);

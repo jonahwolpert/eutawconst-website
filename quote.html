@@ -65,6 +65,11 @@
   <div class="container" style="max-width: 780px;">
     <form class="form" action="https://formspree.io/f/mdaydlko" method="POST">
       <input type="hidden" name="_subject" value="New Quote Request — eutawconst.com">
+      <input type="hidden" name="_next" value="https://www.eutawconst.com/thank-you">
+      <div class="form-hp" aria-hidden="true">
+        <label for="_gotcha">Leave this field empty</label>
+        <input type="text" id="_gotcha" name="_gotcha" tabindex="-1" autocomplete="off">
+      </div>
 
       <div class="form-row">
         <div class="form-group">
@@ -85,6 +90,7 @@
         <div class="form-group">
           <label for="contact_pref">Best Way to Reach You</label>
           <select id="contact_pref" name="contact_pref">
+            <option value="">Choose…</option>
             <option value="phone">Phone call</option>
             <option value="text">Text message</option>
             <option value="email">Email</option>
@@ -100,6 +106,7 @@
         <div class="form-group">
           <label for="waterbody">Lake / Waterway</label>
           <select id="waterbody" name="waterbody">
+            <option value="">Choose…</option>
             <option value="Lake Marion">Lake Marion</option>
             <option value="Lake Moultrie">Lake Moultrie</option>
             <option value="Santee River">Santee River</option>
@@ -112,6 +119,7 @@
       <div class="form-group">
         <label for="service">What do you need built?</label>
         <select id="service" name="service">
+          <option value="">Choose…</option>
           <option value="New Dock">New dock</option>
           <option value="Floating Dock">Floating dock</option>
           <option value="Boat Lift">Boat lift</option>
@@ -127,6 +135,7 @@
       <div class="form-group">
         <label for="timeline">Ideal Timeline</label>
         <select id="timeline" name="timeline">
+          <option value="">Choose…</option>
           <option value="ASAP">As soon as possible</option>
           <option value="1-3 months">Within 1–3 months</option>
           <option value="3-6 months">3–6 months out</option>
@@ -142,6 +151,7 @@
 
       <p class="form-note">* Required. We typically respond within one business day.</p>
       <button type="submit" class="btn btn-primary btn-lg">Request Free Quote</button>
+      <p class="form-status" role="alert"></p>
     </form>
 
     <div class="text-center mt-8">
