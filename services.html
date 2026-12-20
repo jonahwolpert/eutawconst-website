@@ -3,23 +3,25 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Marine Construction Services Lake Marion SC | Dock, Seawall, Boat Lift | Eutaw Construction</title>
-<meta name="description" content="Custom dock construction, floating dock systems, boat lifts, seawalls, boat ramps, and commercial marine work on Lake Marion & Santee Cooper, SC. Free on-site estimates.">
+<title>Dock, Seawall &amp; Boat Lift Services | Eutaw Construction</title>
+<meta name="description" content="Custom docks, floating docks, boat lifts, seawalls, boat ramps, and commercial marine work on Lake Marion and Santee Cooper, SC. Free on-site estimates.">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<link rel="canonical" href="https://www.eutawconst.com/services.html">
+<link rel="canonical" href="https://www.eutawconst.com/services">
 
 <meta property="og:type" content="website">
-<meta property="og:title" content="Marine Construction Services Lake Marion SC | Eutaw Construction">
+<meta property="og:title" content="Dock, Seawall &amp; Boat Lift Services | Eutaw Construction">
 <meta property="og:description" content="Custom dock, seawall, boat lift, and commercial marine work on Lake Marion & Santee Cooper.">
-<meta property="og:url" content="https://www.eutawconst.com/services.html">
+<meta property="og:url" content="https://www.eutawconst.com/services">
 <meta property="og:image" content="https://www.eutawconst.com/images/og-services.jpg">
 <meta name="twitter:card" content="summary_large_image">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+<!-- Fonts (self-hosted; @font-face in /css/styles.css) -->
+<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/styles.css">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 
 <script type="application/ld+json">
 {
@@ -27,7 +29,7 @@
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.eutawconst.com/"},
-    {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.eutawconst.com/services.html"}
+    {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.eutawconst.com/services"}
   ]
 }
 </script>
@@ -35,8 +37,9 @@
 {
   "@context": "https://schema.org",
   "@type": "Service",
+  "name": "Marine Construction Services",
   "serviceType": "Marine Construction",
-  "provider": {"@type": "GeneralContractor", "name": "Eutaw Construction LLC", "url": "https://www.eutawconst.com"},
+  "provider": {"@id": "https://www.eutawconst.com/#business"},
   "areaServed": [{"@type": "Lake", "name": "Lake Marion"}, {"@type": "Lake", "name": "Lake Moultrie"}],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -54,15 +57,16 @@
 </script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 
 <header class="header">
   <div class="header-inner">
-    <a href="/" class="logo" aria-label="Eutaw Construction home">
-      <span class="logo-mark">EC</span>
+    <a href="/" class="logo">
+      <span class="logo-mark" aria-hidden="true">EC</span>
       <span class="logo-text">Eutaw Construction<small>Marine Contractors · Est. 1980s</small></span>
     </a>
     <nav class="nav" aria-label="Primary">
-      <ul class="nav-list">
+      <ul class="nav-list" id="primary-menu">
         <li><a href='/services'>Services</a></li>
         <li><a href='/lake-marion'>Lake Marion</a></li>
         <li><a href='/commercial'>Commercial</a></li>
@@ -70,12 +74,16 @@
         <li><a href='/about'>About</a></li>
         <li><a href='/faq'>FAQ</a></li>
       </ul>
-      <a href="tel:+18039710252" class="nav-phone"><span>📞</span><span class="nav-phone-label">803-971-0252</span></a>
-      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <a href="tel:+18039710252" class="nav-phone">
+        <span aria-hidden="true">📞</span><span class="nav-phone-label">803-971-0252</span><span class="nav-phone-short">Call</span>
+      </a>
+      <a href="/quote" class="btn btn-primary nav-cta"><span class="nav-cta-long">Get a&nbsp;</span>Quote</a>
+      <button class="nav-toggle" aria-label="Menu" aria-controls="primary-menu" aria-expanded="false">☰</button>
     </nav>
   </div>
 </header>
 
+<main id="main" tabindex="-1">
 <section class="page-header">
   <div class="container page-header-inner">
     <div class="breadcrumbs">
@@ -83,31 +91,35 @@
     </div>
     <h1>Marine Construction Services</h1>
     <p class="page-header-subtitle">Complete marine construction for residential and commercial clients on Lake Marion, Lake Moultrie, and the Santee Cooper reservoir system. Every project starts with a site visit and a written quote.</p>
+    <div class="btn-group page-header-actions">
+      <a class="btn btn-primary btn-lg" href="/quote">Request a Free Quote</a>
+      <a href="tel:+18039710252" class="btn btn-secondary btn-lg">Call 803-971-0252</a>
+    </div>
   </div>
 </section>
 
 <section class="section">
-  <div class="container">
+  <nav class="container" aria-label="Services on this page">
     <div class="grid grid-3">
-      <a href="#docks" class="card"><div class="card-icon">⚓</div><h3>Dock Construction</h3><p>Custom residential and commercial docks engineered for your waterfront.</p></a>
-      <a href="#floating" class="card"><div class="card-icon">🌊</div><h3>Floating Docks</h3><p>Consistent water access regardless of Santee Cooper's managed lake level.</p></a>
-      <a href="#lifts" class="card"><div class="card-icon">🚤</div><h3>Boat Lifts</h3><p>Electric and hydraulic lifts for every vessel size.</p></a>
-      <a href="#seawalls" class="card"><div class="card-icon">🧱</div><h3>Seawalls</h3><p>Stop shoreline erosion before it takes your yard.</p></a>
-      <a href="#ramps" class="card"><div class="card-icon">🛥️</div><h3>Boat Ramps</h3><p>Residential and commercial concrete boat ramps.</p></a>
-      <a href="#repair" class="card"><div class="card-icon">🔧</div><h3>Repair & Maintenance</h3><p>Piling replacement, decking, hardware, structural repair.</p></a>
+      <a href="#docks" class="card"><div class="card-icon" aria-hidden="true">⚓</div><span class="card-title">Dock Construction</span><p>Custom residential and commercial docks engineered for your waterfront.</p></a>
+      <a href="#floating" class="card"><div class="card-icon" aria-hidden="true">🌊</div><span class="card-title">Floating Docks</span><p>Consistent water access regardless of Santee Cooper's managed lake level.</p></a>
+      <a href="#lifts" class="card"><div class="card-icon" aria-hidden="true">🚤</div><span class="card-title">Boat Lifts</span><p>Electric and hydraulic lifts for every vessel size.</p></a>
+      <a href="#seawalls" class="card"><div class="card-icon" aria-hidden="true">🧱</div><span class="card-title">Seawalls</span><p>Stop shoreline erosion before it takes your yard.</p></a>
+      <a href="#ramps" class="card"><div class="card-icon" aria-hidden="true">🛥️</div><span class="card-title">Boat Ramps</span><p>Residential and commercial concrete boat ramps.</p></a>
+      <a href="#repair" class="card"><div class="card-icon" aria-hidden="true">🔧</div><span class="card-title">Repair & Maintenance</span><p>Piling replacement, decking, hardware, structural repair.</p></a>
     </div>
-  </div>
+  </nav>
 </section>
 
 <section class="section section-sand" id="docks">
   <div class="container">
     <div class="feature">
-      <div class="feature-media"><img src="/images/gallery/dock-02.jpg" alt="Completed custom covered dock on Lake Marion, SC" loading="lazy"></div>
+      <div class="feature-media"><picture><source type="image/webp" srcset="/images/gallery/dock-02.webp"><img width="952" height="1288" src="/images/gallery/dock-02.jpg" alt="Completed custom covered dock on Lake Marion, SC" loading="lazy"></picture></div>
       <div class="feature-content">
         <span class="eyebrow">Custom Dock Construction</span>
         <h2>Docks Engineered for Your Waterfront</h2>
         <p>We design and build custom docks for residential lakefront properties across Lake Marion and Santee Cooper. Whether you need a simple single-slip dock or a multi-slip structure with a covered boat slip, we engineer each dock to match your property's specific conditions — water depth, bottom composition, exposure to wave and wake action, and how you plan to use the water.</p>
-        <p>Materials include pressure-treated lumber, composite decking, and galvanized or aluminum hardware rated for freshwater. Every dock is built to comply with South Carolina DHEC and Santee Cooper permitting requirements, and we handle permit coordination as part of your project.</p>
+        <p>Materials include pressure-treated lumber, composite decking, and galvanized or aluminum hardware rated for freshwater. Every dock is built to comply with permitting requirements, and we handle permit coordination as part of your project.</p>
         <p><strong>What's included:</strong> site assessment, engineering layout, permit coordination, full installation, and final walkthrough.</p>
         <a class='btn btn-dark mt-4' href='/quote'>Get a Dock Quote</a>
       </div>
@@ -118,7 +130,7 @@
 <section class="section" id="floating">
   <div class="container">
     <div class="feature feature-reverse">
-      <div class="feature-media"><img src="/images/gallery/aerial-01.jpg" alt="Floating dock system along a Lake Marion shoreline, SC" loading="lazy"></div>
+      <div class="feature-media"><picture><source type="image/webp" srcset="/images/gallery/aerial-01.webp"><img width="840" height="1456" src="/images/gallery/aerial-01.jpg" alt="Floating dock system along a Lake Marion shoreline, SC" loading="lazy"></picture></div>
       <div class="feature-content">
         <span class="eyebrow">Floating Dock Systems</span>
         <h2>The Right Choice for Managed Water Levels</h2>
@@ -133,7 +145,7 @@
 <section class="section section-sand" id="lifts">
   <div class="container">
     <div class="feature">
-      <div class="feature-media"><img src="/images/gallery/lift-01.jpg" alt="Boat lift installed inside a covered slip, Lake Marion SC" loading="lazy"></div>
+      <div class="feature-media"><picture><source type="image/webp" srcset="/images/gallery/lift-01.webp"><img width="952" height="1288" src="/images/gallery/lift-01.jpg" alt="Boat lift installed inside a covered slip, Lake Marion SC" loading="lazy"></picture></div>
       <div class="feature-content">
         <span class="eyebrow">Boat Lift Installation</span>
         <h2>Protect Your Boat From the Water When You're Not On It</h2>
@@ -148,7 +160,7 @@
 <section class="section" id="seawalls">
   <div class="container">
     <div class="feature feature-reverse">
-      <div class="feature-media"><img src="/images/gallery/seawall-01.jpg" alt="Completed timber seawall on Lake Marion, SC" loading="lazy"></div>
+      <div class="feature-media"><picture><source type="image/webp" srcset="/images/gallery/seawall-01.webp"><img width="1288" height="952" src="/images/gallery/seawall-01.jpg" alt="Completed timber seawall on Lake Marion, SC" loading="lazy"></picture></div>
       <div class="feature-content">
         <span class="eyebrow">Seawalls & Shoreline Protection</span>
         <h2>Stop the Erosion Before It Takes Your Yard</h2>
@@ -163,7 +175,7 @@
 <section class="section section-sand" id="ramps">
   <div class="container">
     <div class="feature">
-      <div class="feature-media"><img src="/images/commercial-deck.jpg" alt="Poured concrete and timber waterfront access structure, SC" loading="lazy"></div>
+      <div class="feature-media"><picture><source type="image/webp" srcset="/images/commercial-deck.webp"><img width="1288" height="952" src="/images/commercial-deck.jpg" alt="Poured concrete and timber waterfront access structure, SC" loading="lazy"></picture></div>
       <div class="feature-content">
         <span class="eyebrow">Boat Ramp Construction</span>
         <h2>Safe, Graded Launches for Residential & Commercial Use</h2>
@@ -177,7 +189,7 @@
 <section class="section" id="repair">
   <div class="container">
     <div class="feature feature-reverse">
-      <div class="feature-media"><img src="/images/gallery/seawall-04.jpg" alt="Marine construction and repair work in progress, Lake Marion SC" loading="lazy"></div>
+      <div class="feature-media"><picture><source type="image/webp" srcset="/images/gallery/seawall-04.webp"><img width="840" height="1171" src="/images/gallery/seawall-04.jpg" alt="Marine construction and repair work in progress, Lake Marion SC" loading="lazy"></picture></div>
       <div class="feature-content">
         <span class="eyebrow">Repair & Maintenance</span>
         <h2>Catch Small Problems Before They Become Big Ones</h2>
@@ -203,17 +215,18 @@
     </div>
   </div>
 </section>
+</main>
 
 <footer class="footer">
   <div class="container">
     <div class="footer-grid">
       <div class="footer-about">
         <a href="/" class="logo" style="margin-bottom: var(--space-4); display: inline-flex;">
-          <span class="logo-mark">EC</span><span class="logo-text">Eutaw Construction<small>Marine Contractors · Est. 1980s</small></span>
+          <span class="logo-mark" aria-hidden="true">EC</span><span class="logo-text">Eutaw Construction<small>Marine Contractors · Est. 1980s</small></span>
         </a>
         <p>Family-owned marine construction serving Lake Marion, Lake Moultrie, and the Santee Cooper reservoir system.</p>
       </div>
-      <div><h4>Services</h4><ul>
+      <div><h2 class="footer-title">Services</h2><ul>
         <li><a href='/services#docks'>Dock Construction</a></li>
         <li><a href='/services#floating'>Floating Docks</a></li>
         <li><a href='/services#lifts'>Boat Lifts</a></li>
@@ -221,15 +234,17 @@
         <li><a href='/services#ramps'>Boat Ramps</a></li>
         <li><a href='/services#repair'>Repair & Maintenance</a></li>
       </ul></div>
-      <div><h4>Company</h4><ul>
+      <div><h2 class="footer-title">Company</h2><ul>
         <li><a href='/about'>About</a></li>
         <li><a href='/lake-marion'>Lake Marion</a></li>
         <li><a href='/commercial'>Commercial Projects</a></li>
         <li><a href='/gallery'>Gallery</a></li>
         <li><a href='/faq'>FAQ</a></li>
         <li><a href="/blog/">Blog</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/quote">Free Quote</a></li>
       </ul></div>
-      <div><h4>Contact</h4>
+      <div><h2 class="footer-title">Contact</h2>
         <div class="footer-contact-item"><div><strong>Phone</strong><a href="tel:+18037596044">Jonah: (803) 759-6044</a><br><a href="tel:+18039710252">Tommy: (803) 971-0252</a></div></div>
         <div class="footer-contact-item"><div><strong>Email</strong><a href="mailto:jonahwolpert@eutawconst.com">jonahwolpert@eutawconst.com</a></div></div>
         <div class="footer-contact-item"><div><strong>Office</strong>305 Porcher Avenue<br>Eutawville, SC 29048</div></div>
@@ -238,8 +253,8 @@
     <div class="footer-bottom">
       <div>© <span id="yr">2026</span> Eutaw Construction LLC. All rights reserved.</div>
       <div class="footer-social">
-        <a href="https://www.instagram.com/eutawconstruction/" aria-label="Instagram" target="_blank" rel="noopener">IG</a>
-        <a href="https://www.facebook.com/eutawconstruction/" aria-label="Facebook" target="_blank" rel="noopener">FB</a>
+        <a href="https://www.instagram.com/eutawconstruction/" target="_blank" rel="noopener">IG<span class="sr-only"> (Instagram, opens in a new tab)</span></a>
+        <a href="https://www.facebook.com/eutawconstruction/" target="_blank" rel="noopener">FB<span class="sr-only"> (Facebook, opens in a new tab)</span></a>
       </div>
     </div>
   </div>

@@ -3,58 +3,65 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Contact Eutaw Construction LLC | Eutawville SC | 803-971-0252</title>
-<meta name="description" content="Contact Eutaw Construction LLC — family-owned marine contractor in Eutawville, SC. Call 803-971-0252, email jonahwolpert@eutawconst.com, or visit 305 Porcher Avenue.">
+<title>Contact Eutaw Construction | Eutawville SC | 803-971-0252</title>
+<meta name="description" content="Call 803-971-0252, email jonahwolpert@eutawconst.com, or visit 305 Porcher Avenue, Eutawville, SC. Family-owned marine contractor.">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<link rel="canonical" href="https://www.eutawconst.com/contact.html">
+<link rel="canonical" href="https://www.eutawconst.com/contact">
 
 <meta property="og:type" content="website">
-<meta property="og:title" content="Contact Eutaw Construction LLC | Eutawville SC">
+<meta property="og:title" content="Contact Eutaw Construction | Eutawville SC | 803-971-0252">
 <meta property="og:description" content="Call 803-971-0252 or email jonahwolpert@eutawconst.com. Based in Eutawville, SC.">
-<meta property="og:url" content="https://www.eutawconst.com/contact.html">
+<meta property="og:url" content="https://www.eutawconst.com/contact">
 <meta property="og:image" content="https://www.eutawconst.com/images/og-contact.jpg">
 <meta property="og:site_name" content="Eutaw Construction LLC">
 
 <meta name="twitter:card" content="summary_large_image">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+<!-- Fonts (self-hosted; @font-face in /css/styles.css) -->
+<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/styles.css">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "ContactPage",
-  "url": "https://www.eutawconst.com/contact.html",
+  "url": "https://www.eutawconst.com/contact",
   "mainEntity": {"@id": "https://www.eutawconst.com/#business"}
 }
 </script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 
 <header class="header">
   <div class="header-inner">
-    <a href="/" class="logo" aria-label="Eutaw Construction home">
-      <span class="logo-mark">EC</span>
+    <a href="/" class="logo">
+      <span class="logo-mark" aria-hidden="true">EC</span>
       <span class="logo-text">Eutaw Construction<small>Marine Contractors · Est. 1980s</small></span>
     </a>
     <nav class="nav" aria-label="Primary">
-      <ul class="nav-list">
-        <li><a href="/services.html">Services</a></li>
-        <li><a href="/lake-marion.html">Lake Marion</a></li>
-        <li><a href="/commercial.html">Commercial</a></li>
-        <li><a href="/gallery.html">Gallery</a></li>
-        <li><a href="/about.html">About</a></li>
-        <li><a href="/faq.html">FAQ</a></li>
+      <ul class="nav-list" id="primary-menu">
+        <li><a href='/services'>Services</a></li>
+        <li><a href='/lake-marion'>Lake Marion</a></li>
+        <li><a href='/commercial'>Commercial</a></li>
+        <li><a href='/gallery'>Gallery</a></li>
+        <li><a href='/about'>About</a></li>
+        <li><a href='/faq'>FAQ</a></li>
       </ul>
-      <a href="tel:+18039710252" class="nav-phone"><span>📞</span><span class="nav-phone-label">803-971-0252</span></a>
-      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <a href="tel:+18039710252" class="nav-phone">
+        <span aria-hidden="true">📞</span><span class="nav-phone-label">803-971-0252</span><span class="nav-phone-short">Call</span>
+      </a>
+      <a href="/quote" class="btn btn-primary nav-cta"><span class="nav-cta-long">Get a&nbsp;</span>Quote</a>
+      <button class="nav-toggle" aria-label="Menu" aria-controls="primary-menu" aria-expanded="false">☰</button>
     </nav>
   </div>
 </header>
 
+<main id="main" tabindex="-1">
 <section class="page-header">
   <div class="container">
     <nav class="breadcrumbs" aria-label="Breadcrumb">
@@ -82,9 +89,15 @@
         <span class="eyebrow">Send a Message</span>
         <h2>Tell Us About Your Project</h2>
         <form class="form" action="https://formspree.io/f/mdaydlko" method="POST">
+          <input type="hidden" name="_subject" value="New Message — eutawconst.com">
+          <input type="hidden" name="_next" value="https://www.eutawconst.com/thank-you">
+          <div class="form-hp" aria-hidden="true">
+            <label for="_gotcha">Leave this field empty</label>
+            <input type="text" id="_gotcha" name="_gotcha" tabindex="-1" autocomplete="off">
+          </div>
           <div class="form-row">
             <div class="form-group">
-              <label for="name">Name</label>
+              <label for="name">Name *</label>
               <input type="text" id="name" name="name" required autocomplete="name">
             </div>
             <div class="form-group">
@@ -93,7 +106,7 @@
             </div>
           </div>
           <div class="form-group">
-            <label for="email">Email</label>
+            <label for="email">Email *</label>
             <input type="email" id="email" name="email" required autocomplete="email">
           </div>
           <div class="form-group">
@@ -101,11 +114,12 @@
             <input type="text" id="location" name="location" placeholder="Lake Marion, Santee, Eutawville, etc.">
           </div>
           <div class="form-group">
-            <label for="message">What are you thinking of building?</label>
+            <label for="message">What are you thinking of building? *</label>
             <textarea id="message" name="message" rows="6" required placeholder="New dock, seawall repair, boat lift, commercial bid, etc."></textarea>
           </div>
-          <p class="form-note">By submitting, you consent to us contacting you about your project. We do not share your info.</p>
+          <p class="form-note">* Required. By submitting, you consent to us contacting you about your project. We do not share your info.</p>
           <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+          <p class="form-status" role="alert"></p>
         </form>
       </div>
     </div>
@@ -127,41 +141,44 @@
     </div>
   </div>
 </section>
+</main>
 
 <footer class="footer">
   <div class="container">
     <div class="footer-grid">
       <div class="footer-about">
         <a href="/" class="logo" style="margin-bottom: var(--space-4); display: inline-flex;">
-          <span class="logo-mark">EC</span>
+          <span class="logo-mark" aria-hidden="true">EC</span>
           <span class="logo-text">Eutaw Construction<small>Marine Contractors · Est. 1980s</small></span>
         </a>
         <p>Family-owned marine construction serving Lake Marion, Lake Moultrie, and the Santee Cooper reservoir system.</p>
       </div>
       <div>
-        <h4>Services</h4>
+        <h2 class="footer-title">Services</h2>
         <ul>
-          <li><a href="/services.html#docks">Dock Construction</a></li>
-          <li><a href="/services.html#floating">Floating Docks</a></li>
-          <li><a href="/services.html#lifts">Boat Lifts</a></li>
-          <li><a href="/services.html#seawalls">Seawalls</a></li>
-          <li><a href="/services.html#ramps">Boat Ramps</a></li>
-          <li><a href="/services.html#repair">Repair & Maintenance</a></li>
+          <li><a href='/services#docks'>Dock Construction</a></li>
+          <li><a href='/services#floating'>Floating Docks</a></li>
+          <li><a href='/services#lifts'>Boat Lifts</a></li>
+          <li><a href='/services#seawalls'>Seawalls</a></li>
+          <li><a href='/services#ramps'>Boat Ramps</a></li>
+          <li><a href='/services#repair'>Repair & Maintenance</a></li>
         </ul>
       </div>
       <div>
-        <h4>Company</h4>
+        <h2 class="footer-title">Company</h2>
         <ul>
-          <li><a href="/about.html">About</a></li>
-          <li><a href="/lake-marion.html">Lake Marion</a></li>
-          <li><a href="/commercial.html">Commercial Projects</a></li>
-          <li><a href="/gallery.html">Gallery</a></li>
-          <li><a href="/faq.html">FAQ</a></li>
+          <li><a href='/about'>About</a></li>
+          <li><a href='/lake-marion'>Lake Marion</a></li>
+          <li><a href='/commercial'>Commercial Projects</a></li>
+          <li><a href='/gallery'>Gallery</a></li>
+          <li><a href='/faq'>FAQ</a></li>
           <li><a href="/blog/">Blog</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/quote">Free Quote</a></li>
         </ul>
       </div>
       <div>
-        <h4>Contact</h4>
+        <h2 class="footer-title">Contact</h2>
         <div class="footer-contact-item"><div><strong>Phone</strong><a href="tel:+18037596044">Jonah: (803) 759-6044</a><br><a href="tel:+18039710252">Tommy: (803) 971-0252</a></div></div>
         <div class="footer-contact-item"><div><strong>Email</strong><a href="mailto:jonahwolpert@eutawconst.com">jonahwolpert@eutawconst.com</a></div></div>
         <div class="footer-contact-item"><div><strong>Office</strong>305 Porcher Avenue<br>Eutawville, SC 29048</div></div>
@@ -170,8 +187,8 @@
     <div class="footer-bottom">
       <div>© <span id="yr">2026</span> Eutaw Construction LLC. All rights reserved.</div>
       <div class="footer-social">
-        <a href="https://www.instagram.com/eutawconstruction/" aria-label="Instagram" target="_blank" rel="noopener">IG</a>
-        <a href="https://www.facebook.com/eutawconstruction/" aria-label="Facebook" target="_blank" rel="noopener">FB</a>
+        <a href="https://www.instagram.com/eutawconstruction/" target="_blank" rel="noopener">IG<span class="sr-only"> (Instagram, opens in a new tab)</span></a>
+        <a href="https://www.facebook.com/eutawconstruction/" target="_blank" rel="noopener">FB<span class="sr-only"> (Facebook, opens in a new tab)</span></a>
       </div>
     </div>
   </div>

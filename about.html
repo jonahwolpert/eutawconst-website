@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>About Eutaw Construction LLC | 40+ Years Marine Contractor | Eutawville SC</title>
-<meta name="description" content="Eutaw Construction LLC is a family-owned marine contractor in Eutawville, SC. Founder Tommy Wolpert started building docks on Lake Marion in the 1980s. LLC formed in 2020. Call 803-971-0252.">
+<title>About Eutaw Construction | Family Marine Contractor</title>
+<meta name="description" content="Family-owned marine contractor in Eutawville, SC. Tommy Wolpert started building docks on Lake Marion in the 1980s; the LLC was formed in 2020.">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<link rel="canonical" href="https://www.eutawconst.com/about.html">
+<link rel="canonical" href="https://www.eutawconst.com/about">
 
 <meta property="og:type" content="website">
-<meta property="og:title" content="About Eutaw Construction LLC | Eutawville SC">
+<meta property="og:title" content="About Eutaw Construction | Family Marine Contractor">
 <meta property="og:description" content="Family-owned marine construction on Lake Marion since the 1980s. Meet the people who build your dock.">
-<meta property="og:url" content="https://www.eutawconst.com/about.html">
+<meta property="og:url" content="https://www.eutawconst.com/about">
 <meta property="og:image" content="https://www.eutawconst.com/images/og-about.jpg">
 <meta property="og:site_name" content="Eutaw Construction LLC">
 
@@ -19,31 +19,34 @@
 <meta name="twitter:title" content="About Eutaw Construction LLC">
 <meta name="twitter:description" content="Family-owned marine construction on Lake Marion since the 1980s.">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+<!-- Fonts (self-hosted; @font-face in /css/styles.css) -->
+<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/styles.css">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "AboutPage",
-  "url": "https://www.eutawconst.com/about.html",
+  "url": "https://www.eutawconst.com/about",
   "mainEntity": {"@id": "https://www.eutawconst.com/#business"}
 }
 </script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 
 <header class="header">
   <div class="header-inner">
-    <a href="/" class="logo" aria-label="Eutaw Construction home">
-      <span class="logo-mark">EC</span>
+    <a href="/" class="logo">
+      <span class="logo-mark" aria-hidden="true">EC</span>
       <span class="logo-text">Eutaw Construction<small>Marine Contractors · Est. 1980s</small></span>
     </a>
     <nav class="nav" aria-label="Primary">
-      <ul class="nav-list">
+      <ul class="nav-list" id="primary-menu">
         <li><a href='/services'>Services</a></li>
         <li><a href='/lake-marion'>Lake Marion</a></li>
         <li><a href='/commercial'>Commercial</a></li>
@@ -51,12 +54,16 @@
         <li><a href='/about'>About</a></li>
         <li><a href='/faq'>FAQ</a></li>
       </ul>
-      <a href="tel:+18039710252" class="nav-phone"><span>📞</span><span class="nav-phone-label">803-971-0252</span></a>
-      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <a href="tel:+18039710252" class="nav-phone">
+        <span aria-hidden="true">📞</span><span class="nav-phone-label">803-971-0252</span><span class="nav-phone-short">Call</span>
+      </a>
+      <a href="/quote" class="btn btn-primary nav-cta"><span class="nav-cta-long">Get a&nbsp;</span>Quote</a>
+      <button class="nav-toggle" aria-label="Menu" aria-controls="primary-menu" aria-expanded="false">☰</button>
     </nav>
   </div>
 </header>
 
+<main id="main" tabindex="-1">
 <section class="page-header">
   <div class="container">
     <nav class="breadcrumbs" aria-label="Breadcrumb">
@@ -79,7 +86,7 @@
         <p>Everything we build is on water we know by name.</p>
       </div>
       <div class="feature-media">
-        <img src="/images/why-eutaw.jpg" alt="The Eutaw Construction crew at a finished dock on Lake Marion, SC" loading="lazy">
+        <picture><source type="image/webp" srcset="/images/why-eutaw.webp"><img width="840" height="1456" src="/images/why-eutaw.jpg" alt="The Eutaw Construction crew at a finished dock on Lake Marion, SC" loading="lazy"></picture>
       </div>
     </div>
   </div>
@@ -112,7 +119,7 @@
       <article class="card">
         <h3>Our Shop Dog</h3>
         <p>Every good marine crew needs a first mate. Ours rides along to most job sites on Lake Marion.</p>
-        <img src="/images/about-dog.jpg" alt="Eutaw Construction's yellow Lab riding along to a Lake Marion job site, SC" loading="lazy" style="margin-top:var(--space-4);border-radius:var(--radius);width:100%;height:auto;">
+        <picture><source type="image/webp" srcset="/images/about-dog.webp"><img width="784" height="1568" src="/images/about-dog.jpg" alt="Eutaw Construction's yellow Lab riding along to a Lake Marion job site, SC" loading="lazy" style="margin-top:var(--space-4);border-radius:var(--radius);width:100%;height:auto;"></picture>
       </article>
     </div>
   </div>
@@ -128,14 +135,14 @@
           <li><strong>Call or request a quote.</strong> Tell us what you are thinking — full replacement, new build, seawall, lift, or repair.</li>
           <li><strong>Free on-site visit.</strong> We walk your waterfront with you, measure, and look at bottom conditions.</li>
           <li><strong>Written quote.</strong> Clear scope, materials, and price. No surprises mid-project.</li>
-          <li><strong>Permits.</strong> We prepare the SCDHEC / Santee Cooper paperwork when the project needs it.</li>
+          <li><strong>Permits.</strong> We prepare the permit paperwork when the project needs it.</li>
           <li><strong>Build.</strong> Our crew handles the work. We communicate through the schedule.</li>
           <li><strong>Walk-through.</strong> You inspect the finished work before final payment.</li>
         </ol>
         <a class='btn btn-dark mt-6' href='/quote'>Request a Quote</a>
       </div>
       <div class="feature-media">
-        <img src="/images/gallery/dock-01.jpg" alt="Finished residential dock handed off on Lake Marion, SC" loading="lazy">
+        <picture><source type="image/webp" srcset="/images/gallery/dock-01.webp"><img width="1288" height="952" src="/images/gallery/dock-01.jpg" alt="Finished residential dock handed off on Lake Marion, SC" loading="lazy"></picture>
       </div>
     </div>
   </div>
@@ -167,19 +174,20 @@
     </div>
   </div>
 </section>
+</main>
 
 <footer class="footer">
   <div class="container">
     <div class="footer-grid">
       <div class="footer-about">
         <a href="/" class="logo" style="margin-bottom: var(--space-4); display: inline-flex;">
-          <span class="logo-mark">EC</span>
+          <span class="logo-mark" aria-hidden="true">EC</span>
           <span class="logo-text">Eutaw Construction<small>Marine Contractors · Est. 1980s</small></span>
         </a>
         <p>Family-owned marine construction serving Lake Marion, Lake Moultrie, and the Santee Cooper reservoir system.</p>
       </div>
       <div>
-        <h4>Services</h4>
+        <h2 class="footer-title">Services</h2>
         <ul>
           <li><a href='/services#docks'>Dock Construction</a></li>
           <li><a href='/services#floating'>Floating Docks</a></li>
@@ -190,7 +198,7 @@
         </ul>
       </div>
       <div>
-        <h4>Company</h4>
+        <h2 class="footer-title">Company</h2>
         <ul>
           <li><a href='/about'>About</a></li>
           <li><a href='/lake-marion'>Lake Marion</a></li>
@@ -198,10 +206,12 @@
           <li><a href='/gallery'>Gallery</a></li>
           <li><a href='/faq'>FAQ</a></li>
           <li><a href="/blog/">Blog</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/quote">Free Quote</a></li>
         </ul>
       </div>
       <div>
-        <h4>Contact</h4>
+        <h2 class="footer-title">Contact</h2>
         <div class="footer-contact-item"><div><strong>Phone</strong><a href="tel:+18037596044">Jonah: (803) 759-6044</a><br><a href="tel:+18039710252">Tommy: (803) 971-0252</a></div></div>
         <div class="footer-contact-item"><div><strong>Email</strong><a href="mailto:jonahwolpert@eutawconst.com">jonahwolpert@eutawconst.com</a></div></div>
         <div class="footer-contact-item"><div><strong>Office</strong>305 Porcher Avenue<br>Eutawville, SC 29048</div></div>
@@ -210,8 +220,8 @@
     <div class="footer-bottom">
       <div>© <span id="yr">2026</span> Eutaw Construction LLC. All rights reserved.</div>
       <div class="footer-social">
-        <a href="https://www.instagram.com/eutawconstruction/" aria-label="Instagram" target="_blank" rel="noopener">IG</a>
-        <a href="https://www.facebook.com/eutawconstruction/" aria-label="Facebook" target="_blank" rel="noopener">FB</a>
+        <a href="https://www.instagram.com/eutawconstruction/" target="_blank" rel="noopener">IG<span class="sr-only"> (Instagram, opens in a new tab)</span></a>
+        <a href="https://www.facebook.com/eutawconstruction/" target="_blank" rel="noopener">FB<span class="sr-only"> (Facebook, opens in a new tab)</span></a>
       </div>
     </div>
   </div>

@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dock Builder Lake Marion SC | Eutaw Construction LLC | Marine Construction</title>
-<meta name="description" content="Eutaw Construction LLC builds custom docks, seawalls, boat lifts, and marine structures on Lake Marion and Santee Cooper, SC. Family-owned since the 1980s. Free estimates. Call 803-971-0252.">
+<title>Eutaw Construction | Marine Contractor, Lake Marion SC</title>
+<meta name="description" content="Family-owned marine contractor on Lake Marion and Santee Cooper since the 1980s. Custom docks, seawalls, and boat lifts. Free estimates: 803-971-0252.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://www.eutawconst.com/">
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="Dock Builder Lake Marion SC | Eutaw Construction LLC">
+<meta property="og:title" content="Eutaw Construction | Marine Contractor, Lake Marion SC">
 <meta property="og:description" content="Family-owned marine construction on Lake Marion & Santee Cooper since the 1980s. Custom docks, seawalls, boat lifts. Free estimates.">
 <meta property="og:url" content="https://www.eutawconst.com/">
 <meta property="og:image" content="https://www.eutawconst.com/images/og-home.jpg">
@@ -22,13 +22,14 @@
 <meta name="twitter:description" content="Family-owned marine construction on Lake Marion & Santee Cooper since the 1980s.">
 <meta name="twitter:image" content="https://www.eutawconst.com/images/og-home.jpg">
 
-<!-- Fonts -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+<!-- Fonts (self-hosted; @font-face in /css/styles.css) -->
+<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin>
 
 <link rel="stylesheet" href="/css/styles.css">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 
 <!-- Schema: LocalBusiness (site-wide) -->
 <script type="application/ld+json">
@@ -76,19 +77,20 @@
 </script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 
 <!-- HEADER -->
 <header class="header">
   <div class="header-inner">
-    <a href="/" class="logo" aria-label="Eutaw Construction home">
-      <span class="logo-mark">EC</span>
+    <a href="/" class="logo">
+      <span class="logo-mark" aria-hidden="true">EC</span>
       <span class="logo-text">
         Eutaw Construction
         <small>Marine Contractors · Est. 1980s</small>
       </span>
     </a>
     <nav class="nav" aria-label="Primary">
-      <ul class="nav-list">
+      <ul class="nav-list" id="primary-menu">
         <li><a href='/services'>Services</a></li>
         <li><a href='/lake-marion'>Lake Marion</a></li>
         <li><a href='/commercial'>Commercial</a></li>
@@ -97,13 +99,15 @@
         <li><a href='/faq'>FAQ</a></li>
       </ul>
       <a href="tel:+18039710252" class="nav-phone">
-        <span>📞</span><span class="nav-phone-label">803-971-0252</span>
+        <span aria-hidden="true">📞</span><span class="nav-phone-label">803-971-0252</span><span class="nav-phone-short">Call</span>
       </a>
-      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <a href="/quote" class="btn btn-primary nav-cta"><span class="nav-cta-long">Get a&nbsp;</span>Quote</a>
+      <button class="nav-toggle" aria-label="Menu" aria-controls="primary-menu" aria-expanded="false">☰</button>
     </nav>
   </div>
 </header>
 
+<main id="main" tabindex="-1">
 <!-- HERO -->
 <section class="hero" aria-label="Hero">
   <div class="hero-bg-image" style="background-image:url('/images/hero-home.jpg')"></div>
@@ -147,42 +151,42 @@
         <div class="card-icon" aria-hidden="true">⚓</div>
         <h3>Custom Dock Construction</h3>
         <p>Residential and commercial docks built to match your waterfront — water depth, bottom conditions, exposure, and how you use the water.</p>
-        <a class='card-link' href='/services#docks'>Learn more</a>
+        <a class='card-link' href='/services#docks'>More on custom docks</a>
       </article>
 
       <article class="card">
         <div class="card-icon" aria-hidden="true">🌊</div>
         <h3>Floating Dock Systems</h3>
         <p>The right choice for Lake Marion properties where Santee Cooper's managed water levels shift several feet per season.</p>
-        <a class='card-link' href='/services#floating'>Learn more</a>
+        <a class='card-link' href='/services#floating'>More on floating docks</a>
       </article>
 
       <article class="card">
         <div class="card-icon" aria-hidden="true">🚤</div>
         <h3>Boat Lifts</h3>
         <p>Hydraulic and electric lifts for vessels from small fishing boats to large pontoons. Mounted to your dock or independent pilings.</p>
-        <a class='card-link' href='/services#lifts'>Learn more</a>
+        <a class='card-link' href='/services#lifts'>More on boat lifts</a>
       </article>
 
       <article class="card">
         <div class="card-icon" aria-hidden="true">🧱</div>
         <h3>Seawalls & Shoreline Protection</h3>
         <p>Concrete, vinyl sheet pile, and riprap seawalls. New construction and repair of failing walls before they take your yard with them.</p>
-        <a class='card-link' href='/services#seawalls'>Learn more</a>
+        <a class='card-link' href='/services#seawalls'>More on seawalls</a>
       </article>
 
       <article class="card">
         <div class="card-icon" aria-hidden="true">🛥️</div>
         <h3>Boat Ramps</h3>
         <p>Properly graded and poured concrete boat ramps for residential and commercial use on Lake Marion and Santee Cooper waters.</p>
-        <a class='card-link' href='/services#ramps'>Learn more</a>
+        <a class='card-link' href='/services#ramps'>More on boat ramps</a>
       </article>
 
       <article class="card">
         <div class="card-icon" aria-hidden="true">🔧</div>
         <h3>Repair & Maintenance</h3>
         <p>Piling replacement, decking, hardware, and structural repair. Annual inspections before boating season.</p>
-        <a class='card-link' href='/services#repair'>Learn more</a>
+        <a class='card-link' href='/services#repair'>More on repair & maintenance</a>
       </article>
     </div>
 
@@ -197,7 +201,7 @@
   <div class="container">
     <div class="feature">
       <div class="feature-media">
-        <img src="/images/why-eutaw.jpg" alt="Eutaw Construction crew at a finished dock on Lake Marion, SC" loading="lazy" width="1600" height="1182">
+        <picture><source type="image/webp" srcset="/images/why-eutaw.webp"><img src="/images/why-eutaw.jpg" alt="Eutaw Construction crew at a finished dock on Lake Marion, SC" loading="lazy" width="1600" height="1182"></picture>
       </div>
       <div class="feature-content">
         <span class="eyebrow">Why Lake Marion Calls Us</span>
@@ -257,7 +261,7 @@
         <a class='btn btn-dark mt-6' href='/lake-marion'>Lake Marion Dock Building</a>
       </div>
       <div class="feature-media">
-        <img src="/images/service-area.jpg" alt="Dock reaching into Lake Marion toward the Santee Cooper reservoir, SC" loading="lazy" width="1600" height="1182">
+        <picture><source type="image/webp" srcset="/images/service-area.webp"><img src="/images/service-area.jpg" alt="Dock reaching into Lake Marion toward the Santee Cooper reservoir, SC" loading="lazy" width="1600" height="1182"></picture>
       </div>
     </div>
   </div>
@@ -281,18 +285,20 @@
 </section>
 
 <!-- FOOTER -->
+</main>
+
 <footer class="footer">
   <div class="container">
     <div class="footer-grid">
       <div class="footer-about">
         <a href="/" class="logo" style="margin-bottom: var(--space-4); display: inline-flex;">
-          <span class="logo-mark">EC</span>
+          <span class="logo-mark" aria-hidden="true">EC</span>
           <span class="logo-text">Eutaw Construction<small>Marine Contractors · Est. 1980s</small></span>
         </a>
         <p>Family-owned marine construction serving Lake Marion, Lake Moultrie, and the Santee Cooper reservoir system. Custom docks, seawalls, boat lifts, and commercial marine work.</p>
       </div>
       <div>
-        <h4>Services</h4>
+        <h2 class="footer-title">Services</h2>
         <ul>
           <li><a href='/services#docks'>Dock Construction</a></li>
           <li><a href='/services#floating'>Floating Docks</a></li>
@@ -303,7 +309,7 @@
         </ul>
       </div>
       <div>
-        <h4>Company</h4>
+        <h2 class="footer-title">Company</h2>
         <ul>
           <li><a href='/about'>About</a></li>
           <li><a href='/lake-marion'>Lake Marion</a></li>
@@ -311,10 +317,12 @@
           <li><a href='/gallery'>Gallery</a></li>
           <li><a href='/faq'>FAQ</a></li>
           <li><a href="/blog/">Blog</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/quote">Free Quote</a></li>
         </ul>
       </div>
       <div>
-        <h4>Contact</h4>
+        <h2 class="footer-title">Contact</h2>
         <div class="footer-contact-item">
           <div>
             <strong>Phone</strong>
@@ -341,8 +349,8 @@
     <div class="footer-bottom">
       <div>© <span id="yr">2026</span> Eutaw Construction LLC. All rights reserved.</div>
       <div class="footer-social">
-        <a href="https://www.instagram.com/eutawconstruction/" aria-label="Instagram" target="_blank" rel="noopener">IG</a>
-        <a href="https://www.facebook.com/eutawconstruction/" aria-label="Facebook" target="_blank" rel="noopener">FB</a>
+        <a href="https://www.instagram.com/eutawconstruction/" target="_blank" rel="noopener">IG<span class="sr-only"> (Instagram, opens in a new tab)</span></a>
+        <a href="https://www.facebook.com/eutawconstruction/" target="_blank" rel="noopener">FB<span class="sr-only"> (Facebook, opens in a new tab)</span></a>
       </div>
     </div>
   </div>
